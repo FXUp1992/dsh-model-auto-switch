@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "模型自动切换",
+    "description": "自动识别会话当前使用的模型并作为首选；当它的额度耗尽——或主窗口剩余量低于设定阈值——时，会话切到下一个备选并重试失败的那一步。`backups` 是一个有序的 `{ provider, model }` 列表，例如 `[{ provider: 'openai-codex', model: 'gpt-6.2-sol' }]`，每一项都必须指定一个具体模型。`thresholdPercent` 在主窗口剩余量低于该百分比时提前切换（默认 2）；`thresholdWeeklyPercent` 对周窗口做同样的事。点击输入框里模型名称前面的小图标，或打开「设置 > 模型自动切换」，即可可视化编辑。"
+  }
+}

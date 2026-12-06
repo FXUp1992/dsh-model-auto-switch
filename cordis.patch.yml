@@ -1,0 +1,5 @@
+# The bundle inserts one Host plugin row. Its configuration lives in the user's
+# profile patch layer (cordis.patch.yml), so a user's choices survive upgrades.
+- insert:
+    - id: model-auto-switch
+      name: 'dsh-model-auto-switch'

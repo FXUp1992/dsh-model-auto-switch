@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Model auto switch">
+  <defs>
+    <linearGradient id="mas-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <mask id="mas-hole">
+      <rect x="0" y="0" width="36" height="36" fill="#fff"/>
+      <circle cx="25" cy="11" r="3.6" fill="#000"/>
+    </mask>
+  </defs>
+  <rect x="1.5" y="1.5" width="33" height="33" rx="9" fill="url(#mas-bg)"/>
+  <g mask="url(#mas-hole)">
+    <path d="M10 24.5h7.5l3-6.5 3.5 9 2.5-5.5h2.5" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="25" cy="11" r="3.6" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <path d="M28.6 8.4 30.8 6.2" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model auto switch",
+    "description": "Detects the model the session is currently using and treats it as the preferred one; when its quota runs out — or its remaining quota drops below the configured threshold — the session switches to the next backup and retries the failed step. `backups` is an ordered list of `{ provider, model }` entries — for example `[{ provider: 'openai-codex', model: 'gpt-6.2-sol' }]` — and every entry must name a concrete model. `thresholdPercent` switches early once the remaining quota of the main window drops below that percentage (2 by default); `thresholdWeeklyPercent` does the same for the weekly window. Click the small icon in front of the model name in the composer, or open Settings > Model auto switch, to edit it visually."
+  }
+}
